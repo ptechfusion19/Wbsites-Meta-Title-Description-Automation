@@ -1,3 +1,12 @@
+<p align="center">
+  <a href="https://programmx.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/programmxhq/.github/main/brand/logo-dark.png">
+      <img src="https://raw.githubusercontent.com/programmxhq/.github/main/brand/logo-light.png" alt="ProgrammX" width="300">
+    </picture>
+  </a>
+</p>
+
 # Websites Meta Title and Description-Automation
 
 Meta Title & Description automation built in n8n.  
@@ -236,3 +245,7 @@ To run this workflow end‑to‑end you need the following credentials configure
   - Used by `Send JSON` and `Send File`.
 
 Update the sheet IDs, Drive folder, and email addresses in the nodes if you copy this workflow to a different environment.
+
+---
+
+<sub>Built by <a href="https://programmx.com">ProgrammX</a> — AI & blockchain product studio · <a href="mailto:hello@programmx.com">hello@programmx.com</a></sub>
